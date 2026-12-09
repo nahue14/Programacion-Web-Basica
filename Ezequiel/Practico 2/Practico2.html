@@ -1,0 +1,250 @@
+<!DOCTYPE>
+<html>
+    <head>
+        <title>Practico 2</title>
+    </head>
+    <body>
+        <h1><ins>Actividad 1</ins></h1>
+        <p>Indicá si cada afirmación es V (verdadera) o F (falsa). Si es falsa, corregila debajo para que quede bien.<br> 
+        1. (V) Los atributos son características que se agregan a las etiquetas y siempre siguen la sintaxis (etiqueta nombre_atributo = "valor").<br> 
+        2. (F) Si quiero armar una lista con los pasos de una receta donde el orden sí importa, debo usar la etiqueta (ul).<br>  
+        <ins>Respuesta correcta: Si quiero armar una lista con los pasos de una receta donde el orden sí importa, debo usar la etiqueta (ol).</ins><br>
+        3. (V) Para hacer un enlace que lleve a otra sección dentro de la misma página, debo colocar un id en el elemento destino y usar # antes de ese nombre dentro de href.<br> 
+        4. (F) El atributo target="_blank" sirve para que una imagen se vea más grande en la pantalla.<br>
+        <ins>Respuesta correcta: El atributo target="_blank" sirve para que un enlace se abra en una pestaña o ventana nueva del navegador, en lugar de reemplazar la página.</ins><br>  
+        5. (V) Para que una imagen descargada se vea correctamente con (img), el archivo de la foto tiene que estar guardado en la misma carpeta que el archivo .html.<br> 
+        6. (V) El texto que escribimos dentro del atributo alt aparece en pantalla cuando la imagen no logra cargar.</p><br><hr>
+
+    </body>
+</html>
+<!-- ----------------------------------------------------------------------------------------------------------------------------------------------- -->
+<!DOCTYPE>
+<html>
+    <head>
+        <title>Practico 2</title>
+    </head>
+    <body>
+        <h1>Actividad 2</h1>
+        <p>Cada uno de estos fragmentos de código tiene un error que impide que funcione bien. Encontralo, subrayalo y escribí al lado (o debajo) la versión corregida.<br> 
+        1. Enlace en ventana nueva:<a href=<ins>[https://www.wikipedia.org](https:// www.wikipedia.org)</ins> target="_blank">Ir a Wikipedia</a><br> 
+        <ins>Corrección:</ins> <a href = "https:// www.wikipedia.org"target="_blank">Ir a Wikipedia</a><br> 
+        2. Enlace interno a un título: <ins>None <a href="#musica">Ir a Música</a> <h2 id="#musica">Mi música favorita</h2></ins><br> 
+        <ins>Corrección:</ins> <h2 id="#musica">Mi música favorita</h2> <a href="#musica">Ir a Música</a><br>
+        3. Imagen con tamaño modificado:<img src="pelota.png" alt="Pelota de fútbol" style="width: 300px><br>
+        <ins>Corrección:</ins><br><img src = "pelotadefutbol.jpeg" alt="Pelota de fútbol" style="width:300px;"><br>
+        4. Imagen que funciona como enlace: None <a href="https://www.fifa.com"></a> <img src="mundial.png" alt="Copa del Mundo"><br> 
+        <ins>Corrección:</ins><a href="https://www.fifa.com">
+                                  <img src="copamundial.jpeg" alt="Copa del Mundo">
+                              </a><br><hr>
+    </body>
+</html>    
+<!-- ----------------------------------------------------------------------------------------------------------------------------------------------- -->
+<!DOCTYPE>
+<html>
+    <head>
+        <title>Practico 2</title>
+    </head>
+    <body>
+        <h1>Actividad 3</h1>
+        <p>Imaginá que sos el navegador web y leés el siguiente código de listas anidadas:<br>
+    ---------------------------------------
+    <ol> 
+        <li>Deportes con pelota 
+            <ul> 
+                <li>Fútbol</li> 
+                <li>Básquet</li> 
+            </ul> 
+        </li> 
+        <li>Deportes acuáticos 
+            <ul> 
+                <li>Natación</li> 
+                <li>Surf</li> 
+            </ul> 
+        </li> 
+    </ol>
+    <hr>  
+    ---------------------------------------<br>
+        Dibujá o escribí en este espacio exactamente cómo se vería la lista en la pantalla:<br>
+        Respuesta:<br>
+        1. Deportes con pelota<br>
+            - Fútbol<br>
+            - Básquet<br>
+        2. Deportes acuáticos<br>
+            - Natación<br>
+            - Surf<br>
+        Ahora mirá esta línea de código:<img src="messi.jpg" alt="Foto de Lionel Messi" style="width: 400px;"><br>
+        -¿Para qué sirve la parte que dice style="width: 400px;"?<br> 
+        Respuesta: Sirve para que la imagen se vea más grande o más chica en la pantalla, según el valor que le demos a width.<br>
+        -Si te olvidás de descargar la foto messi.jpg o le escribís mal el nombre, ¿qué va a mostrar el navegador?<br> 
+        Respuesta: Va a mostrar el texto alternativo que escribimos en alt, en este caso "Foto de Lionel Messi".<br>
+    </p> 
+    <hr>
+    </body>
+</html>
+<!-- ----------------------------------------------------------------------------------------------------------------------------------------------- -->
+
+<!DOCTYPE>
+<html>
+    <head>
+        <title>Practico 2</title>
+    </head>
+    <body>
+        <h1>Actividad 4</h1>
+        <p>Creá un archivo HTML sobre tu película, serie o videojuego favorito cumpliendo todos estos requisitos:<br>
+        1. Escribí la estructura básica de HTML (<!DOCTYPE html>, <html>, <head>, <title> y <body>).<br>
+        2. Colocá un título principal <h1> con id="arriba" y el nombre de la película, serie o juego.<br>
+        3. Debajo del título, creá dos enlaces internos separados por (<br): ○ Uno que lleve a #personajes. ○ Otro que lleve a #ranking.<br>
+        4. Imagen con link: Descargá una imagen relacionada (guardala en la misma carpeta que tu código), mostrala con un ancho de 350px 
+        usando style, agregale su texto alt y hacé que al hacer clic sobre la imagen se abra su página oficial o un tráiler en una pestaña nueva.<br>
+        5. Sección Personajes (<h2 id="personajes">): Armá una lista no ordenada (<ul>) con al menos 3 personajes principales.<br> 
+        6. Sección Ranking (<h2 id="ranking">): Armá una lista ordenada (<ol>) con tu Top 3 de capítulos, escenas o niveles favoritos (del 1 al 3).<br> 
+        7. Al final de la página, agregá un enlace interno que diga Volver arriba y lleve a #arriba.<br></p><hr>
+    </body>
+</html>
+
+<!DOCTYPE>
+<html>
+    <head>
+        <title>Los juegos del hambre</title>
+    </head>
+    <body>
+        <h1 id="arriba">Los juegos del hambre</h1>
+        <a href="#personajes">Ir a Personajes</a><br>
+        <a href="#ranking">Ir a Ranking</a><br>
+        <a href="https://www.youtube.com/watch?v=sMzrsw3GV_k" target="_blank">
+            <img src="losjuegosdelhambre.jpeg" alt="Los juegos del hambre" style="width:350px;">
+        </a>
+        <h2 id="personajes">Personajes</h2>
+        <ul>
+            <li>Katniss Everdeen</li>
+            <li>Peeta Mellark</li>
+            <li>Haymitch Abernathy</li>
+        </ul>
+        <h2 id="ranking">Ranking</h2>
+        <ol>
+            <li>Pelicula 1: Los juegos del hambre:Parte 1</li>
+            <li>Pelicula 3: Los juegos del hambre: Sinsajo-Parte2</li>
+            <li>Pelicula 6: Los juegos del hambre: Amanecer en la cosecha</li>
+        </ol>
+        <a href="#arriba">Volver arriba</a>
+        <hr>
+
+    </body>
+</html>
+<!-- ----------------------------------------------------------------------------------------------------------------------------------------------- -->
+<!DOCTYPE>
+<html>
+    <head>
+        <title>Practico 2</title>
+    </head>
+    <body>
+        <h1>Actividad 5</h1>
+        Un compañero armó una página web para una tienda de mascotas usando listas anidadas, enlaces e imágenes, pero se le borraron algunas etiquetas y atributos. 
+        Completá los espacios numerados (1) al (9) para que el código funcione correctamente:<br>
+         Pistas:<br>
+            ● (1) y (2): Conectan el enlace de arriba con el título Nuestros productos dentro de la misma página.<br>
+            ● (3) y (4): Fijate con qué etiquetas cierran cada lista para saber si es ordenada o no ordenada.<br>
+            ● (5) y (6): Son los atributos para indicar el link y abrirlo en una ventana o pestaña nueva.<br>
+            ● (7), (8) y (9): Son los atributos para indicar el archivo de la foto, el texto por si no carga y el tamaño.<br><hr>
+    </body>
+</html>
+
+
+<!DOCTYPE html> 
+<html lang="es"> 
+    <head>     
+        <title>Mundo Mascotas</title> 
+    </head> 
+    <body>     
+        <h1 id="inicio">Mundo Mascotas</h1>     
+        <a href="#productos">Ver productos</a><br>
+        <h2 id="productos">Nuestros productos</h2>     
+        <ol>         
+            <li>Perros             
+                <ul>                 
+                    <li>Alimento balanceado</li>                 
+                    <li>Juguetes</li>             
+                </ul>         
+            </li>         
+            <li>Gatos             
+                <ul>                 
+                    <li>Piedritas</li>                 
+                    <li>Rascadores</li>             
+                </ul>         
+            </li>     
+        </ol>      
+        <p>Hacé clic en la foto para ver consejos en una pestaña nueva:</p>     
+        <a href="https://www.wikipedia.org" target="_blank">         
+            <img src="perrito.png" alt="Foto de un perrito" style="width: 300px;">     
+        </a>      
+        <br>     
+            <a href="#inicio">Volver arriba</a> 
+        </body> 
+        </html> 
+        <hr>
+            
+           
+
+<!-- ----------------------------------------------------------------------------------------------------------------------------------------------- -->
+<!DOCTYPE>
+<html>
+    <head>
+        <title>Practico 2</title>
+    </head>
+    <body>
+        <h1>Actividad 6</h1>
+        <p>Programá desde cero una página HTML para una cafetería, panadería, tienda de ropa o local inventado por vos, mezclando todo lo visto en clase:<br>
+        1. Estructura base: Escribí la estructura básica de HTML (<!DOCTYPE html>, <html lang="es">, <head>, <title> y <body>).<br>
+        2. Título y menú en lista: Colocá un <h1> con id="inicio" y el nombre de tu local. Debajo, armá una lista no ordenada (<ul>) que tenga dos enlaces 
+        internos adentro de sus <li>: ○ Uno hacia #catalogo que diga Ver productos. ○ Otro hacia #contacto que diga Nuestras redes.<br>
+        3. Sección Productos (<h2 id="catalogo">): Armá una lista anidada (una lista ordenada <ol> que tenga listas no ordenadas <ul> adentro) con al menos 2 
+        categorías y 2 productos en cada una.<br>
+        4. Producto destacado (imagen con link): Descargá una imagen de tu producto estrella y guardala en la misma carpeta que tu archivo .html. Mostrala con 
+        su atributo alt y un ancho de 400px usando style. Además, hacé que al hacer clic en la imagen se abra una página externa (por ejemplo, una receta o tienda 
+        en internet) en una pestaña nueva. 5. Sección Redes (<h2 id="contacto">): Armá una lista no ordenada (<ul>) con 2 enlaces externos (por ejemplo, Instagram 
+        y YouTube) que se abran en pestaña nueva. 6. Cierre: Al final del documento, agregá un enlace interno que diga Volver arriba y lleve de regreso a #inicio.</p><hr>
+    </body>
+</html>>
+
+<!DOCTYPE>
+<html>
+    <head>
+        <title>Mi Cafetería</title>
+    </head>
+    <body>
+        <h1 id="inicio">Mi Cafetería</h1>
+        <ul>
+            <li><a href="#catalogo">Ver productos</a></li>
+            <li><a href="#contacto">Nuestras redes</a></li>
+        </ul>
+
+        <h2 id="catalogo">Productos</h2>
+        <ol>
+            <li>Café
+                <ul>
+                    <li>Espresso</li>
+                    <li>Latte</li>
+                </ul>
+            </li>
+            <li>Pastelería
+                <ul>
+                    <li>Croissant</li>
+                    <li>Muffin</li>
+                </ul>
+            </li>
+        </ol>
+
+        <p>Producto destacado:</p>
+        <a href="https://www.example.com/receta-cafe" target="_blank">
+            <img src="cafe-destacado.jpg" alt="Café destacado" style="width: 400px;">
+        </a>
+
+        <h2 id="contacto">Redes Sociales</h2>
+        <ul>
+            <li><a href="https://www.instagram.com/micafeteria" target="_blank">Instagram</a></li>
+            <li><a href="https://www.youtube.com/micafeteria" target="_blank">YouTube</a></li>
+        </ul>
+
+        <a href="#inicio">Volver arriba</a>
+</html>
+<!-- ----------------------------------------------------------------------------------------------------------------------------------------------- -->
