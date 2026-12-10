@@ -1,0 +1,18 @@
+h1 {
+    color: blueviolet;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+}
+p {
+    color:red;
+    font-family: sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    font-style: italic;
+    text-align: justify;
+    text-decoration: overline;
+    line-height: 2;
+    letter-spacing: 10px;
+    text-transform: uppercase;
+}
