@@ -1,0 +1,27 @@
+body{background-color: black;}
+.card{background-color: blue;
+     color: goldenrod;
+     font-family: sans-serif;
+     text-align: center;
+     width: 1100px;}
+.card1{background-color: green;
+       color: goldenrod;
+       font-size: 22px;
+      font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+      text-align: center;
+      width: 960px;
+      height: 140px;
+      margin: auto;
+      margin-top: 20px;}
+.card2{background-color: brown;
+       color: goldenrod;
+       font-size: 14px;
+       font-weight: 100px;
+       letter-spacing: 2px;}
+.card3{background-color: black;
+       color: goldenrod;
+       font-size: 50px;
+       padding: 50px;
+       text-align: justify;
+       
+}
