@@ -1,0 +1,9 @@
+.caja {
+    background-color: rgb(18, 108, 243);
+    width: 200px;
+    height: 120px;
+    margin: 15px;
+}
+body {
+    background-color: cadetblue;
+}
