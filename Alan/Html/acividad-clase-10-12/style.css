@@ -1,0 +1,28 @@
+body {
+    background: rgb(96, 159, 162);
+    font-family: 'Times New Roman', Times, serif;
+    color:black;
+}
+.card {
+    background: rgba(20, 178, 17, 0.482);
+    text-align: center;
+    width: 300px;
+    margin: auto;
+    margin-top: 20px;
+
+}
+h1 {
+    padding-top: 10px;
+    font-size: 22px;
+}
+h2 {
+    font-size: 14px;
+    font-weight: 100;
+    letter-spacing: 2px;
+}
+p {
+    font-size: 11px;
+    padding: 20px;
+    text-align: justify;
+
+}
