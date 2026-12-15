@@ -1,0 +1,40 @@
+body {
+    background: beige;
+}
+.caja1 {
+    background: red;
+    height: 120px;
+    width: 200px;
+    margin: 15px;
+    border-color: fuchsia;
+    border-width: 4px;
+    border-style: dashed;
+}
+
+.caja2 {
+    background: orange;
+    height: 120px;
+    width: 200px;
+    margin: 15px;
+    border-color: red;
+    border-width: 18px;
+    border-style: double;
+
+}
+
+.caja3 {
+    background: pink;
+    height: 120px;
+    width: 200px;
+    margin: 15px;
+    border-style: dotted;
+}
+
+.caja4 {
+    background: fuchsia;
+    height: 120px;
+    width: 200px;
+    margin: 15px;
+    border-width: 10px;
+    border-style: groove;
+}
