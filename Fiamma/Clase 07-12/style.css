@@ -1,0 +1,24 @@
+div {
+    background: red;
+    width: 300px;
+    height: 200px;
+}
+.input {
+    width: 100%;
+}
+/*en realidad llama al input, sería sin punto, pero lo puse asi porque sino modificaba a todos los input*/
+
+.formulario {
+    background: red;
+    padding: 10px;
+}
+
+.formulario_input {
+    padding: 10px 0 40px 20px;
+}
+.box {
+    background: red;
+    height: 150px;
+    width: 150px;
+    margin: 10px
+}
